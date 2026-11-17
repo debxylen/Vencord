@@ -23,3 +23,5 @@ ExtensionCache/
 /settings
 
 repos/
+
+scripts/conflict_resolver.py

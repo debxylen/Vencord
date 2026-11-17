@@ -41,6 +41,7 @@ import { React, useMemo,UserStore } from "@webpack/common";
 import { DonateButtonComponent, isDonor } from "./DonateButton";
 import { MacOSVibrancySettings } from "./MacVibrancySettings";
 import { NotificationSection } from "./NotificationSettings";
+import { openPlayground } from "./playground";
 import { WindowsMaterialSettings } from "./WindowsMaterialSettings";
 
 
@@ -222,6 +223,11 @@ function VencordSettings() {
                         text="View Source Code"
                         action={() => VencordNative.native.openExternal("https://github.com/" + gitRemote)}
                     />
+                    {IS_DEV && <QuickAction
+                        Icon={PaintbrushIcon}
+                        text="Open Component Playground"
+                        action={() => openPlayground()}
+                    />}
                 </QuickActionCard>
             </section>
 
