@@ -37,10 +37,10 @@ export const enum IpcEvents {
     OPEN_SETTINGS_FOLDER = "VencordOpenSettingsFolder",
     OPEN_USERPLUGINS_FOLDER = "VencordOpenUserpluginsFolder",
 
-    GET_UPDATES = "VencordGetUpdates",
-    GET_REPO = "VencordGetRepo",
-    UPDATE = "VencordUpdate",
-    BUILD = "VencordBuild",
+    UPDATER_LIST_UPDATES = "VencordGetUpdates",
+    UPDATER_GET_REPO = "VencordGetRepo",
+    UPDATER_FETCH_UPDATE = "VencordUpdate",
+    UPDATER_APPLY_UPDATE = "VencordBuild",
 
     OPEN_MONACO_EDITOR = "VencordOpenMonacoEditor",
     GET_MONACO_THEME = "VencordGetMonacoTheme",

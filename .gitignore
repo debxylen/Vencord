@@ -25,3 +25,5 @@ ExtensionCache/
 repos/
 
 scripts/conflict_resolver.py
+
+.env
