@@ -351,12 +351,12 @@ export const runtimeUserPluginModulesPlugin = {
                 }
             }
 
-            code += `import * as webpackCommon from "./webpack/common";\n`;
-            code += `import * as webpackRoot from "./webpack";\n`;
-            code += `import * as webpackPatcher from "./webpack/patchWebpack";\n`;
-            moduleEntries.push(`"@webpack/common":webpackCommon`, `"@webpack/common/index":webpackCommon`, `"@webpack/common/index.js":webpackCommon`);
-            moduleEntries.push(`"@webpack":webpackRoot`, `"@webpack/index":webpackRoot`, `"@webpack/index.js":webpackRoot`);
-            moduleEntries.push(`"@webpack/patcher":webpackPatcher`, `"@webpack/patcher.js":webpackPatcher`);
+            code += "import * as webpackCommon from \"./webpack/common\";\n";
+            code += "import * as webpackRoot from \"./webpack\";\n";
+            code += "import * as webpackPatcher from \"./webpack/patchWebpack\";\n";
+            moduleEntries.push("\"@webpack/common\":webpackCommon", "\"@webpack/common/index\":webpackCommon", "\"@webpack/common/index.js\":webpackCommon");
+            moduleEntries.push("\"@webpack\":webpackRoot", "\"@webpack/index\":webpackRoot", "\"@webpack/index.js\":webpackRoot");
+            moduleEntries.push("\"@webpack/patcher\":webpackPatcher", "\"@webpack/patcher.js\":webpackPatcher");
 
             code += `export default {${moduleEntries.join(",")}};`;
             return {

@@ -24,7 +24,6 @@ import { Button } from "@components/Button";
 import { InlineCode } from "@components/CodeBlock";
 import { Grid } from "@components/Grid";
 import { Heading } from "@components/Heading";
-import { Margins } from "@components/margins";
 import { Paragraph } from "@components/Paragraph";
 import { Devs } from "@utils/constants";
 import { classNameFactory } from "@utils/css";
