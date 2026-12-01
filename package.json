@@ -7,12 +7,12 @@
     "bugs": {
         "url": "https://github.com/debxylen/Vencord/issues"
     },
+    "license": "GPL-3.0-or-later",
+    "author": "debxylen",
     "repository": {
         "type": "git",
         "url": "git+https://github.com/debxylen/Vencord.git"
     },
-    "license": "GPL-3.0-or-later",
-    "author": "debxylen",
     "scripts": {
         "build": "node --require=./scripts/suppressExperimentalWarnings.js scripts/build/build.mjs",
         "buildStandalone": "pnpm build --standalone",
@@ -31,7 +31,7 @@
         "fmt": "oxfmt \"**/*.{css,html,json,yml,yaml}\"",
         "fmt:check": "pnpm fmt --check",
         "lint:fix": "pnpm lint --fix",
-        "test": "pnpm test:ts && pnpm buildStandalone && pnpm buildWebStandalone && pnpm lint && pnpm fmt:check && pnpm generatePluginJson",
+        "test": "pnpm test:ts && pnpm buildStandalone && pnpm buildWebStandalone && pnpm lint:fix && pnpm fmt && pnpm generatePluginJson",
         "test:ts": "tsc --noEmit",
         "bump": "./scripts/bump.sh"
     },

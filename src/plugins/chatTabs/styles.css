@@ -52,13 +52,13 @@
 }
 
 .vc-chat-tabs-active::before {
-    content: '';
+    content: "";
     position: absolute;
     top: 0;
     left: 0;
     right: 0;
     height: 3px;
-    background: #5865F2;
+    background: #5865f2;
 }
 
 .vc-chat-tabs-title {
