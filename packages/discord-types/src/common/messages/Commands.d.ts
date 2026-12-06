@@ -29,7 +29,8 @@ export interface ChoicesOption {
 
 export interface CommandReturnValue {
     content: string;
-    cancel?: boolean;
+    // TODO: implement
+    // cancel?: boolean;
 }
 
 export interface CommandArgument {

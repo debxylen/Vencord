@@ -26,7 +26,6 @@ import { Paragraph } from "@components/Paragraph";
 import { SettingsTab, wrapTab } from "@components/settings/tabs/BaseTab";
 import { Text } from "@components/Text";
 
-
 function BackupAndRestoreTab() {
     return (
         <SettingsTab>

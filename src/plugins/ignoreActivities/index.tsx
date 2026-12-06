@@ -138,7 +138,6 @@ function IdsListComponent(props: { setValue: (value: string) => void; }) {
             <Heading className={Margins.bottom8}>Filter List</Heading>
             <Paragraph className={Margins.bottom8}>Comma separated list of activity IDs to filter (Useful for filtering specific RPC activities and CustomRPC</Paragraph>
             <TextArea
-                type="text"
                 value={idsList}
                 onChange={handleChange}
                 placeholder="235834946571337729, 343383572805058560"

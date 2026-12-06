@@ -320,7 +320,7 @@ function PluginSettings() {
 
             <ErrorBoundary noop>
                 <TextInput
-                    inputClassName={cl("filter-control")}
+                    style={{ height: 40 }}
                     placeholder="Search for a plugin..."
                     value={searchValue.value}
                     onChange={onSearch}
